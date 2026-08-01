@@ -1,4 +1,4 @@
-<img src="sugata100-github-banner.png" alt="sugata100-github-banner.png" />
+![logo](sugata100-github-banner.png)
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1DXXH6aQcv/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/sugata_patra_?igsh=MWp4c2ZhajMyZnk4NQ==) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@sugata_in_gaming?si=-coV8qN0OTysP-P4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:123456gamelive@gmail.com) 
 <img src="https://share.google/wX811dvqOfWN35NoZ" alt="google code gif">
