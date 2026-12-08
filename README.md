@@ -9,7 +9,7 @@
 Full-Stack Web Developer and founder of **Metamorpix**. I build and deploy modern web applications using React, Vite, Supabase, and Vercel.
 
 - 🌐 **Portfolio:** [https://sugata-patra.vercel.app/]
-- 💼 **Agency:** Metamorpix
+- 💼 **Company :** Metamorpix [https://metamorpix.vercel.app/]
 - 📫 **Reach me:** [123456gamelive@gmail.com]
 
 <br clear="right" />
