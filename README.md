@@ -1,18 +1,79 @@
-<!-- Keep your @sugata100 banner image at the very top -->
+<p align="center">
+  <a href="https://sugata-patra.vercel.app/">
+    <img
+      src="https://sugata-patra.vercel.app/sugata-patra.jpg"
+      alt="Sugata Patra — Full-Stack Web Developer and Founder of Metamorpix"
+      title="Sugata Patra"
+      width="160"
+      height="160"
+    />
+  </a>
+</p>
 
-<br />
+<h1 align="center">Sugata Patra</h1>
 
-<img align="right" src="https://github.com/sugata100.png" alt="Sugata Patra" title="Sugata Patra - Full-Stack Web Developer" width="130" />
+<p align="center">
+  <strong>Full-Stack Web Developer &amp; Founder of <a href="https://metamorpix.vercel.app/">Metamorpix</a></strong><br />
+  Independent Web Developer from West Bengal, India · Building fast, mobile-first web apps &amp; e-commerce brands
+</p>
 
-### Hi, I'm Sugata Patra 👋
+<p align="center">
+  <a href="https://sugata-patra.vercel.app/">Portfolio</a> ·
+  <a href="https://metamorpix.vercel.app/">Metamorpix</a> ·
+  <a href="https://dev.to/sugata_patra">Dev.to</a> ·
+  <a href="https://123456gamelive.medium.com">Medium</a> ·
+  <a href="https://in.linkedin.com/in/sugata-patra-5a276b437">LinkedIn</a> ·
+  <a href="https://x.com/Sugata_Patra">X</a> ·
+  <a href="https://www.facebook.com/share/1AJS89jShB/">Facebook</a>
+</p>
 
-Full-Stack Web Developer and founder of **Metamorpix**. I build and deploy modern web applications using React, Vite, Supabase, and Vercel.
+---
 
-- 🌐 **Portfolio:** [https://sugata-patra.vercel.app/]
-- 💼 **Company :** Metamorpix [https://metamorpix.vercel.app/]
-- 📫 **Reach me:** [123456gamelive@gmail.com]
+## About Me
 
-<br clear="right" />
+Hi, I'm **Sugata Patra** (`@sugata100`), an independent **Full-Stack Web Developer** from West Bengal, India, and the **Founder of [Metamorpix](https://metamorpix.vercel.app/)**, an e-commerce parent company focused on building and scaling niche online stores.
+
+I build fast, mobile-first production websites, work on technical SEO and cloud backends, and write practical developer guides on [Dev.to](https://dev.to/sugata_patra) and [Medium](https://123456gamelive.medium.com).
+
+- **Official Website:** [https://sugata-patra.vercel.app/](https://sugata-patra.vercel.app/)
+- **Parent Company:** [Metamorpix](https://metamorpix.vercel.app/)
+- **Location:** West Bengal, India
+
+---
+
+## Featured Projects
+
+- **[Metamorpix](https://metamorpix.vercel.app/)** — E-commerce parent company founded by Sugata Patra, focused on building and scaling niche online stores.
+- **[Mahakal Gym & Fitness Studio](https://mahakalgymandfitnessstudio.in)** — Mobile-first official website designed, developed, and deployed for a local fitness studio with production SEO.
+- **[Sugata Patra Official Portfolio](https://sugata-patra.vercel.app/)** — Personal website, projects showcase, and technical writing hub.
+
+---
+
+## Tech Stack
+
+`HTML` · `CSS` · `JavaScript` · `React` · `Vite` · `Supabase` · `GitHub` · `Vercel` · `SEO`
+
+---
+
+## Featured Articles
+
+- [How I Built and Deployed a Real Local Gym Website](https://dev.to/sugata_patra/how-i-built-and-deployed-a-real-local-gym-website-3l2m) — *Dev.to*
+- [How I Manage Media Storage and Free-Tier Limits in Supabase](https://medium.com/@123456gamelive/how-i-manage-media-storage-and-free-tier-limits-in-supabase-c257eb5cc33e) — *Medium*
+- [Why I Started Metamorpix as a Class 12 Student and Web Developer](https://medium.com/@123456gamelive/why-i-started-metamorpix-as-a-class-12-student-and-web-developer-825a0fbf9a43) — *Medium*
+- [Setting Up Google Search Console for a Vercel Website: A Step-by-Step Guide](https://medium.com/@123456gamelive/setting-up-google-search-console-for-a-vercel-website-a-step-by-step-guide-45911579348a) — *Medium*
+- [How I Built and Deployed a Real Local Gym Website Using Free Hosting](https://medium.com/@123456gamelive/how-i-built-and-deployed-a-real-local-gym-website-using-free-hosting-50d1eec35267) — *Medium*
+
+---
+
+## Official Profiles
+
+- **Portfolio:** [https://sugata-patra.vercel.app/](https://sugata-patra.vercel.app/)
+- **GitHub:** [https://github.com/sugata100](https://github.com/sugata100)
+- **Dev.to:** [https://dev.to/sugata_patra](https://dev.to/sugata_patra)
+- **Medium:** [https://123456gamelive.medium.com](https://123456gamelive.medium.com)
+- **LinkedIn:** [https://in.linkedin.com/in/sugata-patra-5a276b437](https://in.linkedin.com/in/sugata-patra-5a276b437)
+- **X (Twitter):** [https://x.com/Sugata_Patra](https://x.com/Sugata_Patra)
+- **Facebook:** [https://www.facebook.com/share/1AJS89jShB/](https://www.facebook.com/share/1AJS89jShB/)
 
 ![logo](sugata100-github-banner.png)
 ## 🌐 Socials:
